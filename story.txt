@@ -1,0 +1,6 @@
+Once upon a time
+in a process far away
+a little fork happened
+and then came exec
+the parent waited
+happily ever after

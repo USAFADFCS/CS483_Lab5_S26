@@ -1,0 +1,4 @@
+Roses are red
+Violets are blue
+Fork and exec
+Are fun things to do
